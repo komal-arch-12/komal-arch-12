@@ -1,16 +1,19 @@
-## Hi there 👋
+## Komal
 
-<!--
-**komal-arch-12/komal-arch-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student exploring tech.
 
-Here are some ideas to get you started:
+Currently working on:
+- Python fundamentals  
+- Web development basics
+- DSA in C++  
+- Getting comfortable with Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Goals for 2026:
+- Upload projects consistently  
+- Contribute to open source  
+- Build strong dev skills
+
+---
+One commit at a time.
+
+
