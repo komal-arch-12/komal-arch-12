@@ -8,7 +8,7 @@ Currently working on:
 - DSA in C++  
 - Getting comfortable with Git & GitHub
 
-Goals for 2026:
+Goals for 2027:
 - Upload projects consistently  
 - Contribute to open source  
 - Build strong dev skills
